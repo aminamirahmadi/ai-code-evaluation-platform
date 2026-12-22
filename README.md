@@ -54,7 +54,7 @@ The project is considered successful when:
 - It runs locally on Ubuntu using documented setup instructions.
 
 ## 8. Proposed technology
-- Python 3.12+
+- Python 3.13
 - FastAPI
 - Pydantic
 - Pytest
